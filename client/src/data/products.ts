@@ -1,0 +1,216 @@
+export interface Product {
+    id: number;
+    name: string;
+    price: number;
+    image: string;
+    badge?: string;
+    category: string;
+    sizes: string[];
+    theme: string;
+    dateAdded: string; // For "New Arrival" sorting
+}
+
+export const products: Product[] = [
+    {
+        id: 1,
+        name: "Floral Printed Kurti",
+        price: 999,
+        image: "https://images.unsplash.com/photo-1583391733981-19cc968230b2?w=400",
+        badge: "New",
+        category: "Kurtis",
+        sizes: ["S", "M", "L", "XL"],
+        theme: "Floral Prints",
+        dateAdded: "2023-10-01",
+    },
+    {
+        id: 2,
+        name: "Festive Special Set",
+        price: 1499,
+        image: "https://images.unsplash.com/photo-1598522325074-042db73aa4e6?w=400",
+        badge: "Trending",
+        category: "Ethnic Sets",
+        sizes: ["M", "L", "XL", "XXL"],
+        theme: "Festive Special",
+        dateAdded: "2023-09-15",
+    },
+    {
+        id: 3,
+        name: "Kids Party Frock",
+        price: 799,
+        image: "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400",
+        category: "Casual Dresses",
+        sizes: ["XS", "S"],
+        theme: "Casual Everyday",
+        dateAdded: "2023-08-20",
+    },
+    {
+        id: 4,
+        name: "Silk Designer Dupatta",
+        price: 599,
+        image: "https://images.unsplash.com/photo-1610652492500-ded49ceeb5d8?w=400",
+        category: "Ethnic Sets",
+        sizes: ["M", "L"],
+        theme: "Traditional Ethnic",
+        dateAdded: "2023-07-10",
+    },
+    {
+        id: 5,
+        name: "Cotton Lounge Set",
+        price: 1299,
+        image: "https://images.unsplash.com/photo-1596783074918-c84cb06531ca?w=400",
+        badge: "Sale",
+        category: "Co-ords for Women",
+        sizes: ["S", "M", "L"],
+        theme: "Casual Everyday",
+        dateAdded: "2023-06-05",
+    },
+    {
+        id: 6,
+        name: "Palazzo Bottom Wear",
+        price: 699,
+        image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400",
+        category: "Western Tops",
+        sizes: ["M", "L", "XL"],
+        theme: "Modern Workwear",
+        dateAdded: "2023-05-25",
+    },
+    {
+        id: 7,
+        name: "Embroidered Kurti Set",
+        price: 1799,
+        image: "https://images.unsplash.com/photo-1610652492500-ded49ceeb5d8?w=400",
+        category: "Anarkali Kurtis",
+        sizes: ["L", "XL", "XXL"],
+        theme: "Traditional Ethnic",
+        dateAdded: "2023-10-05",
+    },
+    {
+        id: 8,
+        name: "Printed Nighty",
+        price: 899,
+        image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400",
+        category: "Maxi Dresses",
+        sizes: ["XL", "XXL", "XXXL"],
+        theme: "Casual Everyday",
+        dateAdded: "2023-04-15",
+    },
+    {
+        id: 9,
+        name: "Anarkali Kurti",
+        price: 1599,
+        image: "https://images.unsplash.com/photo-1583391733981-19cc968230b2?w=400",
+        badge: "New",
+        category: "Anarkali Kurtis",
+        sizes: ["S", "M", "L"],
+        theme: "Traditional Ethnic",
+        dateAdded: "2023-10-10",
+    },
+    {
+        id: 10,
+        name: "Traditional Kurti Pant",
+        price: 1899,
+        image: "https://images.unsplash.com/photo-1598522325074-042db73aa4e6?w=400",
+        category: "Indo-Western",
+        sizes: ["M", "L", "XL"],
+        theme: "Indo-Western Fusion",
+        dateAdded: "2023-09-01",
+    },
+    {
+        id: 11,
+        name: "Kids Ethnic Wear",
+        price: 899,
+        image: "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400",
+        category: "Ethnic Sets",
+        sizes: ["XS", "S"],
+        theme: "Festive Special",
+        dateAdded: "2023-08-15",
+    },
+    {
+        id: 12,
+        name: "Chiffon Dupatta",
+        price: 499,
+        image: "https://images.unsplash.com/photo-1610652492500-ded49ceeb5d8?w=400",
+        badge: "Sale",
+        category: "Ethnic Sets",
+        sizes: ["Free Size"],
+        theme: "Traditional Ethnic",
+        dateAdded: "2023-07-20",
+    },
+    {
+        id: 13,
+        name: "Boho Maxi Dress",
+        price: 2100,
+        image: "https://images.unsplash.com/photo-1596783074918-c84cb06531ca?w=400",
+        category: "Maxi Dresses",
+        sizes: ["M", "L", "XL"],
+        theme: "Boho Chic",
+        dateAdded: "2023-10-12",
+    },
+    {
+        id: 14,
+        name: "Minimalist Office Top",
+        price: 1250,
+        image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400",
+        category: "Office Wear",
+        sizes: ["S", "M", "L"],
+        theme: "Minimal Elegant",
+        dateAdded: "2023-09-25",
+    },
+    {
+        id: 15,
+        name: "Solid Classic Shirt",
+        price: 1500,
+        image: "https://images.unsplash.com/photo-1610652492500-ded49ceeb5d8?w=400",
+        category: "Western Tops",
+        sizes: ["M", "L", "XL"],
+        theme: "Solid Classics",
+        dateAdded: "2023-08-30",
+    },
+    {
+        id: 16,
+        name: "Street Style Jacket",
+        price: 3200,
+        image: "https://images.unsplash.com/photo-1583391733981-19cc968230b2?w=400",
+        category: "Western Tops",
+        sizes: ["L", "XL"],
+        theme: "Street Style",
+        dateAdded: "2023-10-15",
+    }
+];
+
+export const categories = [
+    "Kurtis",
+    "Western Tops",
+    "Casual Dresses",
+    "Partywear Dresses",
+    "Co-ords for Women",
+    "Ethnic Sets",
+    "Anarkali Kurtis",
+    "Indo-Western",
+    "Office Wear",
+    "Maxi Dresses",
+];
+
+export const sizes = ["XS", "S", "M", "L", "XL", "XXL", "XXXL"];
+
+export const priceRanges = [
+    { label: "Rs. 199 – Rs. 764", min: 199, max: 764 },
+    { label: "Rs. 765 – Rs. 1330", min: 765, max: 1330 },
+    { label: "Rs. 1331 – Rs. 1896", min: 1331, max: 1896 },
+    { label: "Rs. 1897 – Rs. 2462", min: 1897, max: 2462 },
+    { label: "Rs. 2463 – Rs. 3028", min: 2463, max: 3028 },
+    { label: "Rs. 3029 – Rs. 3598", min: 3029, max: 3598 },
+];
+
+export const themes = [
+    "Boho Chic",
+    "Floral Prints",
+    "Minimal Elegant",
+    "Traditional Ethnic",
+    "Indo-Western Fusion",
+    "Solid Classics",
+    "Festive Special",
+    "Modern Workwear",
+    "Street Style",
+    "Casual Everyday",
+];
